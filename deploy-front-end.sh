@@ -1,0 +1,1 @@
+aws s3 cp front-end/ s3://pro-homeinv-app --recursive --acl=public-read
